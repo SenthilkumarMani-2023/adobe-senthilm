@@ -2,7 +2,7 @@
   "public": {
     "default": {
       "commerce-core-endpoint": "https://www.aemshop.net/graphql",
-      "commerce-endpoint": "https://www.aemshop.net/cs-graphql",
+      "commerce-endpoint": "https://edge-sandbox-graph.adobe.io/api/b95ca6c1-01a9-40a9-9496-b8b9ec515eb0/graphql",
       "commerce-assets-enabled": true,
       "commerce-free-gifts-enabled": true,
       "headers": {
